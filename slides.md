@@ -1,5 +1,6 @@
 ---
 theme: default
+layout: default
 title: "Hire Me. by DK24 — Get hired for what you build"
 info: |
   FOSS Open Source Community presentation for Hire Me. by DK24.
@@ -11,307 +12,208 @@ class: text-left
 highlighter: shiki
 drawings:
   persist: false
-transition: slide-left
+transition: fade
 css: unocss
 ---
 
 <DkChrome index="01" />
 
-<div class="flex flex-col justify-center max-w-3xl">
-<div v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 420 } }" class="flex items-baseline gap-2.5 mb-6">
-<span class="text-2xl font-bold tracking-tight text-white">Hire Me<span class="inline-block w-1.5 h-1.5 bg-[#4ADE80] ml-0.5 align-baseline"></span></span>
-<span class="text-base dk-muted font-normal">by</span>
-<img src="/dk24-logo.png" alt="DK24" class="h-4 w-auto object-contain self-center translate-y-[1px]" />
-</div>
-<h1 v-motion :initial="{ opacity: 0, y: 20 }" :enter="{ opacity: 1, y: 0, transition: { duration: 520, delay: 90 } }" class="text-6xl font-bold mb-5">
-Get hired for<br />
-<span class="dk-green">what you build.</span>
+<NetworkMesh :nodes="54" :max-dist="168" :seed="24" :opacity="0.88" />
+
+<div class="relative z-10 flex flex-col items-start text-left max-w-xl" style="margin-left: 0 !important; margin-right: auto !important;">
+<h1 v-motion :initial="{ opacity: 0, y: 16 }" :enter="{ opacity: 1, y: 0, transition: { duration: 480 } }" class="text-7xl font-extrabold tracking-tight text-white mb-4 leading-none whitespace-nowrap">
+Hire Me<span class="inline-block w-3 h-3 bg-[#4ADE80] ml-1 align-baseline"></span>
 </h1>
-<p v-motion :initial="{ opacity: 0, y: 16 }" :enter="{ opacity: 1, y: 0, transition: { duration: 500, delay: 180 } }" class="text-lg dk-muted max-w-xl mb-7">
-Internships &amp; fresher roles for the Mangaluru–Udupi ecosystem.
-</p>
-<div v-motion :initial="{ opacity: 0 }" :enter="{ opacity: 1, transition: { duration: 500, delay: 280 } }" class="flex items-center gap-3 text-xs dk-muted">
-<span class="w-2 h-2 rounded-full bg-[#4ADE80] dk-pulse"></span>
-<span><strong class="text-white">COSC</strong> · <strong class="text-white">Sceptix</strong> · <strong class="text-white">SOSC</strong></span>
+<div v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450, delay: 90 } }" class="flex items-center gap-3 mb-7 whitespace-nowrap">
+<span class="text-lg font-mono uppercase tracking-[0.18em] dk-muted">powered by</span>
+<img src="/dk24-logo.png" alt="DK24" class="h-7 w-auto object-contain" />
 </div>
+<p v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 460, delay: 170 } }" class="text-2xl font-semibold text-white whitespace-nowrap">
+Get hired for <span class="dk-green">what you build.</span>
+</p>
 </div>
 
 <!--
-Welcome everyone! Today we're sharing Hire Me. by DK24 — built by students from COSC, Sceptix, and SOSC for the Mangaluru–Udupi tech ecosystem.
+Welcome everyone! Today we want to tell you the story of how Hire Me. by DK24 came to life across three student communities in Mangaluru–Udupi.
 -->
 
 ---
-transition: slide-left
 ---
 
-<DkChrome index="02" tag="The Spark" />
+<DkChrome index="02" tag="Chapter 01 · The Spark" />
 
 <div class="flex flex-col justify-center">
 <h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-6">
-It started in<br />
-<span class="dk-green">a community chat.</span>
+A random chat in core —<br />
+<span class="dk-green">then one message changed it.</span>
 </h1>
-<div class="grid grid-cols-2 gap-5 mb-5">
-<div v-click class="dk-card flex flex-col gap-2.5 py-4 px-5">
+<div v-click class="dk-card dk-card-accent flex flex-col gap-3 py-5 px-6 max-w-2xl mb-5">
 <div class="flex items-center justify-between text-xs">
-<div class="flex items-center gap-2">
-<img src="/deveesh.png" alt="Deveesh Shetty" class="w-6 h-6 rounded-full object-cover object-top border border-[#4ADE80]/40 shrink-0" />
-<span class="font-semibold dk-green">Deveesh Shetty</span>
+<div class="flex items-center gap-2.5">
+<img src="/deveesh.png" alt="Deveesh Shetty" class="w-7 h-7 rounded-full object-cover object-top border border-[#4ADE80]/40 shrink-0" />
+<span class="font-semibold dk-green text-sm">Deveesh Shetty</span>
 </div>
 <span class="font-mono text-[11px] dk-muted">04/07 · 7:50 PM</span>
 </div>
-<p class="text-sm text-[#D6DFDA] leading-relaxed">
+<p class="text-base text-[#E6ECE9] leading-relaxed">
 "We have another interesting project to build — a job portal and Hire Me platform. There is a need in the region for it."
 </p>
 </div>
-<div v-click class="dk-card dk-card-accent flex flex-col gap-2.5 py-4 px-5">
-<div class="flex items-center justify-between text-xs">
-<div class="flex items-center gap-2">
-<img src="/aditya.jpg" alt="Aditya Punja" class="w-6 h-6 rounded-full object-cover object-top border border-[#4ADE80]/40 shrink-0" />
-<span class="font-semibold dk-green">Aditya Punja</span>
-</div>
-<span class="font-mono text-[11px] dk-muted">04/07 · 8:04 PM</span>
-</div>
-<p class="text-sm text-[#D6DFDA] leading-relaxed">
-"Startups are already posting internship needs in our WhatsApp group — DK24 students are skilled and ready."
-</p>
-</div>
-</div>
 <div v-click class="flex items-center gap-2.5 text-xs dk-muted">
 <lucide-arrow-right class="w-4 h-4 dk-green shrink-0" />
-<span>Ship a real platform for <strong class="text-white">Mangaluru–Udupi</strong> that puts regional talent on the map for ecosystem players &amp; government.</span>
+<span>One goal: build a real hiring platform for <strong class="text-white">Mangaluru–Udupi</strong>.</span>
 </div>
 </div>
 
 <!--
-This didn't start as a slide deck idea — it started in our WhatsApp group back in July. Deveesh flagged the regional need, and Aditya pointed out that startups were already dropping internship requests in the group while DK24 students had the skills. Our job was to build it and prove what student builders in Mangaluru–Udupi can ship.
+It really started as a random conversation in the DK24 core group. One evening, Deveesh casually dropped "we have one more project to build" — a regional job portal and Hire Me platform. Minutes later, Aditya pointed out that startups were already dropping internship needs right in the WhatsApp group while our students had the skills. That turned into a mission to build something real for Mangaluru–Udupi.
 -->
 
 ---
-transition: slide-left
 ---
 
-<DkChrome index="03" tag="The Gap" />
+<DkChrome index="03" tag="Chapter 02 · The Problem" />
 
 <div class="flex flex-col justify-center">
-<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-7">
-Talent is here.<br />
-<span class="dk-green">Discovery is broken.</span>
+<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-6">
+Mangaluru has the talent.<br />
+<span class="dk-green">The bridge is missing.</span>
 </h1>
-<div class="grid grid-cols-2 gap-5">
-<div v-click class="dk-card dk-card-accent flex flex-col gap-3.5 py-5">
-<div class="flex items-center gap-2.5 text-sm font-semibold dk-green">
-<lucide-code-2 class="w-4 h-4" />
-<span>On Campus</span>
+<div class="grid grid-cols-2 gap-4">
+<div v-click class="dk-card flex items-start gap-3.5 py-4 px-5">
+<div class="w-9 h-9 rounded-lg bg-[#4ADE80]/10 border border-[#4ADE80]/25 flex items-center justify-center shrink-0 mt-0.5">
+<lucide-map-pin-off class="w-4 h-4 dk-green" />
 </div>
-<ul class="space-y-3 text-base text-[#D6DFDA] list-none pl-0 m-0">
-<li class="flex items-center gap-2.5">
-<lucide-check class="w-4 h-4 dk-green shrink-0" />
-<span>Real projects &amp; open source</span>
-</li>
-<li class="flex items-center gap-2.5">
-<lucide-check class="w-4 h-4 dk-green shrink-0" />
-<span>Hackathon winners</span>
-</li>
-<li class="flex items-center gap-2.5">
-<lucide-check class="w-4 h-4 dk-green shrink-0" />
-<span>Learning in public</span>
-</li>
-</ul>
+<div>
+<div class="text-sm font-semibold text-white mb-1">Talent leaves the coast</div>
+<p class="text-xs dk-muted leading-relaxed m-0">Skilled graduates move to Bengaluru right after college because local roles are hard to discover.</p>
 </div>
-<div v-click class="dk-card flex flex-col gap-3.5 py-5">
-<div class="flex items-center gap-2.5 text-sm font-semibold text-white">
-<lucide-unlink class="w-4 h-4 dk-muted" />
-<span>In Hiring</span>
 </div>
-<ul class="space-y-3 text-base dk-muted list-none pl-0 m-0">
-<li class="flex items-center gap-2.5">
-<lucide-minus class="w-4 h-4 dk-muted shrink-0" />
-<span>Internships buried in WhatsApp</span>
-</li>
-<li class="flex items-center gap-2.5">
-<lucide-minus class="w-4 h-4 dk-muted shrink-0" />
-<span>Resumes hide real code</span>
-</li>
-<li class="flex items-center gap-2.5">
-<lucide-minus class="w-4 h-4 dk-muted shrink-0" />
-<span>No trusted proof signal</span>
-</li>
-</ul>
+<div v-click class="dk-card flex items-start gap-3.5 py-4 px-5">
+<div class="w-9 h-9 rounded-lg bg-[#4ADE80]/10 border border-[#4ADE80]/25 flex items-center justify-center shrink-0 mt-0.5">
+<lucide-search-x class="w-4 h-4 dk-green" />
+</div>
+<div>
+<div class="text-sm font-semibold text-white mb-1">Startups hire in the dark</div>
+<p class="text-xs dk-muted leading-relaxed m-0">Local startups and tech teams lack a fast, trusted way to reach vetted interns and freshers nearby.</p>
+</div>
+</div>
+<div v-click class="dk-card flex items-start gap-3.5 py-4 px-5">
+<div class="w-9 h-9 rounded-lg bg-[#4ADE80]/10 border border-[#4ADE80]/25 flex items-center justify-center shrink-0 mt-0.5">
+<lucide-message-square-warning class="w-4 h-4 dk-green" />
+</div>
+<div>
+<div class="text-sm font-semibold text-white mb-1">Buried in WhatsApp forwards</div>
+<p class="text-xs dk-muted leading-relaxed m-0">Internship and hiring asks get lost across random college groups, DMs, and forwarded threads.</p>
+</div>
+</div>
+<div v-click class="dk-card flex items-start gap-3.5 py-4 px-5">
+<div class="w-9 h-9 rounded-lg bg-[#4ADE80]/10 border border-[#4ADE80]/25 flex items-center justify-center shrink-0 mt-0.5">
+<lucide-file-x class="w-4 h-4 dk-green" />
+</div>
+<div>
+<div class="text-sm font-semibold text-white mb-1">Resumes hide real builders</div>
+<p class="text-xs dk-muted leading-relaxed m-0">Keyword job boards ignore students shipping real code, open-source work, and hackathon wins.</p>
+</div>
 </div>
 </div>
 </div>
 
 <!--
-Across coastal Karnataka, students are building real projects, winning hackathons, and learning in public outside the classroom. Yet startups nearby rarely hear about them, and generic job boards bury genuine builders under keyword resumes.
+These are the real gaps we kept seeing in Mangaluru–Udupi: skilled students leave for Bengaluru because local opportunities stay invisible, startups struggle to find vetted local interns, leads get lost in WhatsApp forwards, and generic resumes hide the people who actually build.
 -->
 
 ---
-transition: slide-left
 ---
 
-<DkChrome index="04" tag="The Solution" />
+<DkChrome index="04" tag="Chapter 03 · The Network" />
 
 <div class="flex flex-col justify-center">
-<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-7">
-Builders &amp; startups,<br />
-<span class="dk-green">connected.</span>
+<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-2">
+Three communities, <span class="dk-green">one consortium.</span>
 </h1>
-<div class="grid grid-cols-3 gap-4">
-<div v-click class="dk-card flex flex-col justify-between gap-5 py-5">
-<div>
-<lucide-github class="w-5 h-5 dk-green mb-3" />
-<h3 class="text-lg font-semibold text-white mb-1.5">Proof Over Paper</h3>
-<p class="text-sm dk-muted">Projects, GitHub &amp; hackathon wins.</p>
-</div>
-<div class="text-[11px] font-mono dk-green">STUDENTS</div>
-</div>
-<div v-click class="dk-card dk-card-accent flex flex-col justify-between gap-5 py-5">
-<div>
-<lucide-badge-check class="w-5 h-5 dk-green mb-3" />
-<h3 class="text-lg font-semibold text-white mb-1.5">DK24 Verified</h3>
-<p class="text-sm text-[#D6DFDA]">Club-backed trust signal.</p>
-</div>
-<div class="text-[11px] font-mono dk-green">TRUST LAYER</div>
-</div>
-<div v-click class="dk-card flex flex-col justify-between gap-5 py-5">
-<div>
-<lucide-kanban class="w-5 h-5 dk-green mb-3" />
-<h3 class="text-lg font-semibold text-white mb-1.5">Hiring Pipeline</h3>
-<p class="text-sm dk-muted">Post roles &amp; track stages.</p>
-</div>
-<div class="text-[11px] font-mono dk-green">STARTUPS</div>
-</div>
-</div>
-</div>
-
-<!--
-Hire Me bridges the gap with three pillars: proof of work front and center, a meaningful DK24 Verified community badge (since member clubs hold a high bar for entry), and a direct hiring pipeline for startups — from prototypes to full-time roles.
--->
-
----
-transition: slide-left
----
-
-<DkChrome index="05" tag="The Consortium" />
-
-<div class="flex flex-col justify-center max-w-3xl">
-<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-3">
-The community<br />
-<span class="dk-green">behind Hire Me.</span>
-</h1>
-<p v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450, delay: 90 } }" class="text-base dk-muted mb-6">
-DK24 connects college tech communities across Mangaluru–Udupi.
+<p v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450, delay: 90 } }" class="text-sm dk-muted mb-4">
+Three independent campus communities united under DK24.
 </p>
-<div v-motion :initial="{ opacity: 0, y: 16 }" :enter="{ opacity: 1, y: 0, transition: { duration: 480, delay: 160 } }" class="grid grid-cols-3 gap-4 mb-6">
-<div class="dk-card dk-card-accent py-3.5 px-4 flex items-center gap-3.5">
-<img src="/logos/cosc.jpg" alt="COSC" class="w-11 h-11 rounded-lg object-cover bg-white shrink-0" />
-<div class="text-lg font-bold dk-green">COSC</div>
-</div>
-<div class="dk-card dk-card-accent py-3.5 px-4 flex items-center gap-3.5">
-<img src="/logos/spectix.jpeg" alt="Sceptix" class="w-11 h-11 rounded-lg object-cover bg-[#e5e5e5] shrink-0" />
-<div class="text-lg font-bold dk-green">Sceptix</div>
-</div>
-<div class="dk-card dk-card-accent py-3.5 px-4 flex items-center gap-3.5">
-<img src="/logos/sosc.png" alt="SOSC" class="w-11 h-11 rounded-lg object-cover shrink-0" />
-<div class="text-lg font-bold dk-green">SOSC</div>
-</div>
-</div>
-<div v-motion :initial="{ opacity: 0 }" :enter="{ opacity: 1, transition: { duration: 450, delay: 250 } }" class="flex flex-wrap gap-2.5 text-xs">
-<span class="dk-pill">Collaboration</span>
-<span class="dk-pill">Learning in public</span>
-<span class="dk-pill">Building real solutions</span>
+<div v-motion :initial="{ opacity: 0, y: 14 }" :enter="{ opacity: 1, y: 0, transition: { duration: 500, delay: 140 } }">
+<ClubWave />
 </div>
 </div>
 
 <!--
-Hire Me was built by students from COSC, Sceptix, and SOSC under DK24 — helping campuses share knowledge, collaborate across colleges, and build real solutions together.
+And we already had the network to solve it: COSC, Sceptix, and SOSC united under DK24 — built on collaboration, learning in public, and shipping real solutions together.
 -->
 
 ---
-transition: slide-left
+---
+
+<DkChrome index="05" tag="Chapter 04 · What We Built" />
+
+<div class="grid grid-cols-12 gap-6 items-center">
+<div class="col-span-5 flex flex-col justify-center">
+<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-3 leading-tight">
+So we built<br />
+<span class="dk-green">Hire Me.</span>
+</h1>
+<p v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450, delay: 90 } }" class="text-base dk-muted leading-relaxed">
+A hiring portal where companies find students by the work they have built.
+</p>
+</div>
+<div v-motion :initial="{ opacity: 0, x: 20, scale: 0.98 }" :enter="{ opacity: 1, x: 0, scale: 1, transition: { duration: 500, delay: 140 } }" class="col-span-7 rounded-xl overflow-hidden border border-[#4ADE80]/25 bg-[#060a08] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)]">
+<div class="flex items-center justify-between px-3.5 py-2 bg-[#0d1712] border-b border-white/5">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#4ADE80]/70"></span>
+</div>
+<span class="font-mono text-[10px] dk-muted tracking-wide">hire.dk24.org</span>
+<span class="w-8"></span>
+</div>
+<video src="/hireme.mp4" autoplay loop muted playsinline controls class="w-full block max-h-[340px] object-contain bg-black"></video>
+</div>
+</div>
+
+<!--
+So we built Hire Me. around three pillars: proof of work front and center, a meaningful DK24 Verified community badge, and a direct hiring pipeline for startups — from prototypes to full-time roles.
+-->
+
+---
 ---
 
 <DkChrome index="06" tag="How It Works" />
 
-<div class="flex flex-col justify-center">
-<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-7">
-Sign-in to <span class="dk-green">opportunity.</span>
-</h1>
-<div class="grid grid-cols-4 gap-3.5">
-<div v-click class="dk-card flex flex-col gap-3 py-5">
-<div class="flex items-center justify-between">
-<span class="dk-step-num">1</span>
-<lucide-log-in class="w-4 h-4 dk-muted" />
-</div>
-<h3 class="text-base font-semibold text-white">Sign in</h3>
-<p class="text-xs dk-muted">Google + choose role.</p>
-</div>
-<div v-click class="dk-card flex flex-col gap-3 py-5">
-<div class="flex items-center justify-between">
-<span class="dk-step-num">2</span>
-<lucide-user-cog class="w-4 h-4 dk-muted" />
-</div>
-<h3 class="text-base font-semibold text-white">Profile</h3>
-<p class="text-xs dk-muted">Skills, projects &amp; GitHub.</p>
-</div>
-<div v-click class="dk-card dk-card-accent flex flex-col gap-3 py-5">
-<div class="flex items-center justify-between">
-<span class="dk-step-num">3</span>
-<lucide-shield-check class="w-4 h-4 dk-green" />
-</div>
-<h3 class="text-base font-semibold text-white">Verify</h3>
-<p class="text-xs text-[#D6DFDA]">Submit USN for DK24.</p>
-</div>
-<div v-click class="dk-card flex flex-col gap-3 py-5">
-<div class="flex items-center justify-between">
-<span class="dk-step-num">4</span>
-<lucide-rocket class="w-4 h-4 dk-muted" />
-</div>
-<h3 class="text-base font-semibold text-white">Apply or hire</h3>
-<p class="text-xs dk-muted">Track every stage.</p>
-</div>
-</div>
-</div>
+<JourneySteps />
 
 <!--
 From Google sign-in to role selection, profile setup with skills and projects, USN verification against DK24 club membership, and tracking applications or candidates — the entire flow lives in one place.
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="07" tag="Verification" />
 
-<div v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="mb-5">
-<h1 class="text-3xl font-bold">
-Verification that <span class="dk-green">means something.</span>
+<div class="grid grid-cols-12 gap-6 items-center">
+<div class="col-span-5 flex flex-col justify-center">
+<h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-3 leading-tight">
+Verification that<br />
+<span class="dk-green">carries real weight.</span>
 </h1>
+<p v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450, delay: 90 } }" class="text-base dk-muted leading-relaxed">
+Submit your USN — matched to DK24 club membership (with admin review fallback) to unlock your verified badge.
+</p>
 </div>
-
-```mermaid {scale: 0.94}
-%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor': '#0E1C14', 'primaryTextColor': '#F3F5F4', 'primaryBorderColor': '#4ADE80', 'lineColor': '#4ADE80', 'secondaryColor': '#0B130F', 'tertiaryColor': '#0B130F', 'edgeLabelBackground': '#060A08', 'fontFamily': 'Plus Jakarta Sans, Inter, sans-serif' }}}%%
-flowchart LR
-  A["USN Submitted"] --> B{"Club Roster<br/>Match?"}
-  B -- "Matched" --> C["DK24 Verified"]
-  B -- "Unmatched" --> D["Admin Review"]
-  D -- "Approved" --> C
-  C --> E["Recruiter Trust"]
-```
-
-<div v-click class="grid grid-cols-3 gap-3 mt-6 text-xs">
-<div class="dk-card py-2.5 px-3.5 flex items-center gap-2 text-white">
-<lucide-check class="w-4 h-4 dk-green shrink-0" />
-<span>USN submitted</span>
+<div v-motion :initial="{ opacity: 0, x: 20, scale: 0.98 }" :enter="{ opacity: 1, x: 0, scale: 1, transition: { duration: 500, delay: 140 } }" class="col-span-7 rounded-xl overflow-hidden border border-[#4ADE80]/25 bg-[#060a08] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.85)]">
+<div class="flex items-center justify-between px-3.5 py-2 bg-[#0d1712] border-b border-white/5">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-white/15"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#4ADE80]/70"></span>
 </div>
-<div class="dk-card py-2.5 px-3.5 flex items-center gap-2 text-white">
-<lucide-check class="w-4 h-4 dk-green shrink-0" />
-<span>Matched to club roster</span>
+<span class="font-mono text-[10px] dk-muted tracking-wide">hire.dk24.org</span>
+<span class="w-8"></span>
 </div>
-<div class="dk-card dk-card-accent py-2.5 px-3.5 flex items-center gap-2 text-white">
-<lucide-badge-check class="w-4 h-4 dk-green shrink-0" />
-<span>DK24 Verified badge</span>
+<video src="/verfication.mp4" autoplay loop muted playsinline controls class="w-full block max-h-[340px] object-contain bg-black"></video>
 </div>
 </div>
 
@@ -320,7 +222,6 @@ When a student submits their USN, it is matched directly against DK24 member clu
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="08" tag="For Students" />
@@ -333,29 +234,29 @@ Built for students <span class="dk-green">who ship.</span>
 <div v-click class="dk-card flex items-center gap-3.5 py-5">
 <lucide-folder-git-2 class="w-5 h-5 dk-green shrink-0" />
 <div>
-<h3 class="text-base font-semibold text-white">Show Your Work</h3>
-<p class="text-xs dk-muted">Projects, GitHub &amp; hackathon wins.</p>
+<h3 class="text-base font-semibold text-white mb-0.5">Show What You Built</h3>
+<p class="text-xs dk-muted">Projects, GitHub repos &amp; hackathon wins.</p>
 </div>
 </div>
 <div v-click class="dk-card flex items-center gap-3.5 py-5">
 <lucide-sliders-horizontal class="w-5 h-5 dk-green shrink-0" />
 <div>
-<h3 class="text-base font-semibold text-white">Filter Roles</h3>
-<p class="text-xs dk-muted">By role type &amp; work model.</p>
+<h3 class="text-base font-semibold text-white mb-0.5">Filter the Right Roles</h3>
+<p class="text-xs dk-muted">Search by role type &amp; work model.</p>
 </div>
 </div>
 <div v-click class="dk-card flex items-center gap-3.5 py-5">
 <lucide-activity class="w-5 h-5 dk-green shrink-0" />
 <div>
-<h3 class="text-base font-semibold text-white">Track Applications</h3>
-<p class="text-xs dk-muted">Live pipeline stage at a glance.</p>
+<h3 class="text-base font-semibold text-white mb-0.5">Track Every Stage</h3>
+<p class="text-xs dk-muted">No black holes — live progress at a glance.</p>
 </div>
 </div>
 <div v-click class="dk-card flex items-center gap-3.5 py-5">
 <lucide-bell class="w-5 h-5 dk-green shrink-0" />
 <div>
-<h3 class="text-base font-semibold text-white">Useful Updates</h3>
-<p class="text-xs dk-muted">New roles &amp; status alerts.</p>
+<h3 class="text-base font-semibold text-white mb-0.5">Timely Updates</h3>
+<p class="text-xs dk-muted">Alerts on new roles &amp; status changes.</p>
 </div>
 </div>
 </div>
@@ -366,7 +267,6 @@ Students get a clean portfolio-style profile for their builds, filters by role t
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="09" tag="Recruiter Dashboard" />
@@ -423,7 +323,8 @@ KH
 <div>
 <div class="text-xs font-semibold text-white flex items-center gap-2">
 Kaushik H S
-<span class="px-1.5 py-0.5 rounded bg-[#4ADE80]/15 dk-green text-[10px]">Accepted</span>
+<span class="px-1.5 py-0.5 rounded bg-[#4ADE80]/15 dk-green text-[10px]">DK24 Verified</span>
+<span class="px-1.5 py-0.5 rounded bg-white/10 text-white text-[10px]">Accepted</span>
 </div>
 <div class="text-[11px] dk-muted">SDE Intern · Class of 2026</div>
 </div>
@@ -441,31 +342,30 @@ On the recruiter side, teams filter by skills, graduation year, and DK24 status,
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="10" tag="FOSS & Ops" />
 
 <div class="flex flex-col justify-center">
 <h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-7">
-Open-source ethos,<br />
-<span class="dk-green">community-run.</span>
+Built with<br />
+<span class="dk-green">open-source values.</span>
 </h1>
 <div class="grid grid-cols-3 gap-4">
 <div v-click class="dk-card flex flex-col gap-2.5 py-5">
-<lucide-file-spreadsheet class="w-5 h-5 dk-green" />
-<h3 class="text-base font-semibold text-white">CSV Roster Sync</h3>
-<p class="text-xs dk-muted">Add members or bulk import via CSV.</p>
+<lucide-terminal class="w-5 h-5 dk-green" />
+<h3 class="text-base font-semibold text-white">Proof Over Credentials</h3>
+<p class="text-xs dk-muted leading-relaxed">Judge builders by commits, shipped projects &amp; wins.</p>
 </div>
 <div v-click class="dk-card flex flex-col gap-2.5 py-5">
-<lucide-eye class="w-5 h-5 dk-green" />
-<h3 class="text-base font-semibold text-white">Learning in Public</h3>
-<p class="text-xs dk-muted">Shipped code over static resumes.</p>
+<lucide-file-spreadsheet class="w-5 h-5 dk-green" />
+<h3 class="text-base font-semibold text-white">Low-Friction Club Ops</h3>
+<p class="text-xs dk-muted leading-relaxed">Add members individually or bulk import via CSV.</p>
 </div>
 <div v-click class="dk-card dk-card-accent flex flex-col gap-2.5 py-5">
 <lucide-sprout class="w-5 h-5 dk-green" />
-<h3 class="text-base font-semibold text-white">Coastal Flywheel</h3>
-<p class="text-xs text-[#D6DFDA]">Local startups hire local builders.</p>
+<h3 class="text-base font-semibold text-white">Coastal Tech Flywheel</h3>
+<p class="text-xs text-[#D6DFDA] leading-relaxed">Local startups hire &amp; grow local student builders.</p>
 </div>
 </div>
 </div>
@@ -475,7 +375,6 @@ Club admins can add members individually or bulk import a CSV and review unmatch
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="11" tag="The Team" />
@@ -563,7 +462,6 @@ Hire Me was built across two tracks — an 8-member Frontend team crafting the U
 -->
 
 ---
-transition: slide-left
 ---
 
 <DkChrome index="12" tag="Track Record" />
@@ -613,12 +511,13 @@ Before Hire Me, our communities proved how fast we ship together. When AIC Nitte
 -->
 
 ---
-transition: fade-out
 ---
 
 <DkChrome index="13" tag="Q & A" />
 
-<div class="flex flex-col justify-center max-w-3xl">
+<NetworkMesh :nodes="52" :max-dist="165" :seed="77" :opacity="0.85" />
+
+<div class="relative z-10 flex flex-col justify-center max-w-3xl">
 <div v-motion :initial="{ opacity: 0, y: 12 }" :enter="{ opacity: 1, y: 0, transition: { duration: 420 } }" class="flex items-baseline gap-2.5 mb-6">
 <span class="text-2xl font-bold tracking-tight text-white">Hire Me<span class="inline-block w-1.5 h-1.5 bg-[#4ADE80] ml-0.5 align-baseline"></span></span>
 <span class="text-base dk-muted font-normal">by</span>

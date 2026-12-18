@@ -43,24 +43,18 @@
   }
 }
 
-.slidev-layout {
+/* Persistent canvas background so slide changes never flicker or move the backdrop */
+#slide-content {
   background-color: var(--dk-bg);
-  color: var(--dk-text);
-  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  padding: 3.85rem 3.5rem 3.35rem 3.5rem;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
   background-image:
     radial-gradient(ellipse 55% 60% at 88% 18%, rgba(34, 197, 94, 0.13), transparent 70%),
     radial-gradient(ellipse 45% 45% at 10% 92%, rgba(22, 101, 52, 0.12), transparent 68%),
     radial-gradient(rgba(74, 222, 128, 0.11) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 24px 24px;
+  overflow: hidden;
 }
 
-.slidev-layout::before {
+#slide-content::before {
   content: '';
   position: absolute;
   top: -18%;
@@ -70,7 +64,36 @@
   background: radial-gradient(circle, rgba(74, 222, 128, 0.11) 0%, transparent 70%);
   filter: blur(42px);
   pointer-events: none;
+  z-index: 0;
   animation: dkAurora 14s ease-in-out infinite;
+}
+
+.slidev-layout {
+  background: transparent !important;
+  color: var(--dk-text);
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  padding: 3.85rem 3.5rem 3.35rem 3.5rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1;
+}
+
+/* Seamless overlapping crossfade between slides — no sliding or black flash */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100%;
+  height: 100%;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0 !important;
 }
 
 .slidev-layout h1 {
@@ -98,18 +121,16 @@
   animation: dkPulse 2.4s ease-out infinite;
 }
 
-/* Smooth spring-like v-click transitions */
+/* Gentle, seamless v-click reveals */
 .slidev-vclick-target {
   transition:
-    opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
-    filter 0.4s ease;
+    opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .slidev-vclick-hidden {
   opacity: 0 !important;
-  transform: translateY(16px) scale(0.97);
-  filter: blur(2px);
+  transform: translateY(8px);
 }
 
 .dk-chrome-top {
@@ -149,7 +170,7 @@
   align-items: center;
   justify-content: space-between;
   pointer-events: none;
-  z-index: 10;
+  z-index: 20;
 }
 
 .dk-url {
