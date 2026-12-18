@@ -292,7 +292,11 @@ const pillars = [
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: transform 0.28s ease, box-shadow 0.28s ease, border-width 0.28s ease;
+  transition:
+    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    border-width 0.28s ease;
+  will-change: transform;
 }
 
 .orbit-node.is-active,
@@ -331,10 +335,12 @@ const pillars = [
   overflow: hidden;
   backdrop-filter: blur(10px);
   transition:
-    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 0.28s ease,
-    box-shadow 0.28s ease,
-    background 0.28s ease;
+    transform 0.42s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.52s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s ease,
+    box-shadow 0.42s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.35s ease;
+  will-change: transform, opacity;
 }
 
 .pillar-bar {

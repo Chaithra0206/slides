@@ -44,7 +44,7 @@ Welcome everyone! Today we want to tell you the story of how Hire Me. by DK24 ca
 
 <div class="flex flex-col justify-center">
 <h1 v-motion :initial="{ opacity: 0, y: 18 }" :enter="{ opacity: 1, y: 0, transition: { duration: 450 } }" class="text-4xl font-bold mb-6">
-A random chat in core —<br />
+A random chat in core <br />
 <span class="dk-green">then one message changed it.</span>
 </h1>
 <div v-click class="dk-card dk-card-accent flex flex-col gap-3 py-5 px-6 max-w-2xl mb-5">

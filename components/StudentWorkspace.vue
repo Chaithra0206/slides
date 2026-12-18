@@ -166,12 +166,21 @@ const stages = [
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.04),
     0 12px 26px -16px rgba(0, 0, 0, 0.8);
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition:
+    transform 0.42s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.52s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
 }
 
 .bento-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(74, 222, 128, 0.36);
+  transform: translate3d(0, -4px, 0) scale(1.012);
+  border-color: rgba(74, 222, 128, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 20px 36px -18px rgba(0, 0, 0, 0.85),
+    0 0 22px -10px rgba(74, 222, 128, 0.28);
 }
 
 .bento-hero {
@@ -270,7 +279,11 @@ const stages = [
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.1);
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition:
+    transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.28s ease,
+    border-color 0.28s ease,
+    color 0.24s ease;
 }
 
 .filter-pill.is-active,
